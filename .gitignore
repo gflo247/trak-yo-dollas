@@ -13,4 +13,6 @@ __pycache__/
 test-results/
 .claude/*
 !.claude/settings.json
-life-changes.png
+# Root-level screenshots stay local; og.png is the published social image.
+/*.png
+!/og.png
