@@ -13,3 +13,4 @@ __pycache__/
 test-results/
 .claude/*
 !.claude/settings.json
+life-changes.png
